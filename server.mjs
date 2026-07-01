@@ -930,7 +930,7 @@ function sanitizeDisplayName(value) {
 
 function sanitizeDelayFrames(value) {
   const parsed = Math.floor(Number(value));
-  return Number.isFinite(parsed) ? Math.min(maxInputDelayFrames, Math.max(1, parsed)) : 2;
+  return Number.isFinite(parsed) ? Math.min(maxInputDelayFrames, Math.max(0, parsed)) : 2;
 }
 
 function sanitizeBackendId(value) {

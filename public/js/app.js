@@ -188,7 +188,7 @@ dom.backendSelect.addEventListener("change", () => {
 });
 
 dom.delayFrames.addEventListener("change", () => {
-  const sanitized = clamp(Number(dom.delayFrames.value), 1, maxInputDelayFrames);
+  const sanitized = clamp(Number(dom.delayFrames.value), 0, maxInputDelayFrames);
   dom.delayFrames.value = String(sanitized);
   if (isLocalHost()) {
     connection.send("update-settings", {
